@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from glmigrations!")
+from .main import main
+
+__all__ = ["main"]

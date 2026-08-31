@@ -7,7 +7,10 @@ authors = [
     { name = "Guillaume Alexandre" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "python-dotenv>=1.2.3",
+    "python-gitlab>=8.5.0",
+]
 
 [project.scripts]
 glmigrations = "glmigrations:main"
@@ -15,3 +18,8 @@ glmigrations = "glmigrations:main"
 [build-system]
 requires = ["uv_build>=0.12.3,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.16.5",
+]
